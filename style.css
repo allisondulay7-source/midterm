@@ -1,0 +1,210 @@
+
+/* JJK Header Theme */
+.jjk-header {
+  background: linear-gradient(90deg, #000 0%, maroon 100%);
+  color: white;
+  box-shadow: 0 0 15px rgba(128, 0, 0, 0.8);
+  animation: fadeSlideDown 1s ease-out;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Nav Links */
+.jjk-header .nav-link {
+  color: white !important;
+  position: relative;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+.jjk-header .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background: maroon;
+  transition: width 0.3s ease;
+  box-shadow: 0 0 8px maroon;
+}
+
+.jjk-header .nav-link:hover {
+  color: maroon !important;
+  text-shadow: 0 0 10px maroon;
+}
+
+.jjk-header .nav-link:hover::after {
+  width: 100%;
+}
+
+/* Header animation */
+@keyframes fadeSlideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+/* =========================
+   Global Styles
+   ========================= */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #000000;
+  background-image: url('images/mainBG.jpg');
+  background-size: cover;          
+  background-position: center center;
+  background-repeat: no-repeat;
+  margin: 0;
+  padding: 0;
+  color: white;
+}
+
+
+.video-wrapper video {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;        /* smooth rounded edges */
+  transition: all 0.3s ease;  /* smooth hover effect */
+}
+
+.video-wrapper video:hover {
+  transform: scale(1.02);                  /* slight zoom */
+  box-shadow: 0 0 20px maroon;             /* glowing maroon shadow */
+}
+
+
+
+/* =========================
+   Navigation Bar
+   ========================= */
+header nav ul li a {
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+  color: #ffc107 !important; /* Yellow hover effect */
+}
+
+
+
+
+/* =========================
+   Buttons
+   ========================= */
+button,
+.btn {
+  transition: transform 0.2s ease-in-out;
+}
+
+button:hover,
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* =========================
+   Forms
+   ========================= */
+form {
+  background: #fdfdfd;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+form label {
+  font-weight: bold;
+}
+
+form input,
+form textarea {
+  margin-bottom: 10px;
+}
+.btn-primary {
+  background-color: maroon;
+  border-color: maroon;
+}
+
+.btn-primary:hover {
+  background-color: #800000; /* darker maroon on hover */
+  border-color: #800000;
+}
+
+.btn-primary:active,
+.btn-primary:focus {
+  background-color: #660000 !important; /* even darker on click */
+  border-color: #660000 !important;
+}
+
+
+.form-control:focus {
+  border-color: maroon; /* optional, for border highlight */
+  box-shadow: 0 0 5px maroon, 0 0 10px maroon;
+  outline: none; /* removes default browser outline */
+}
+
+
+
+.video-box {
+  width: 100%;
+  border-radius: 10px;
+  margin: 10px;                   /* add space around video so shadow is visible */
+  transition: all 0.3s ease;
+}
+
+.video-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px 5px maroon;  /* stronger maroon shadow */
+}
+
+.video-section figcaption {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  color: white;
+  opacity: 0.9;
+  transition: opacity 0.3s ease;
+}
+
+.video-box:hover + figcaption {
+  opacity: 1;   /* brighten caption when hovered */
+}
+
+
+.service-box {
+  background: #ffffff;                     /* dark base to match JJK theme */
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(0,0,0,0.6);
+}
+
+.service-box img {
+  border-bottom: 2px solid maroon;      /* touch of maroon */
+}
+
+.service-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px 5px maroon;      /* glowing maroon shadow */
+}
+
+.service-box figcaption {
+  color: #000000;
+  transition: color 0.3s ease;
+}
+
+.service-box:hover figcaption h5 {
+  color: maroon;                        /* title turns maroon on hover */
+}
+
+
